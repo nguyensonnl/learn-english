@@ -1,0 +1,85 @@
+employee: nhân viên
+employer: chủ lao động
+manager: người quản lý
+director: giám đốc
+supervisor: người giám sát
+excutive: người điều hành cao cấp
+colleague / coworker: đồng nghiệp
+assistant: trợ lý
+secretary: thư ký
+intern: thực tập
+candidate: ứng viên
+recruiter: nhà tuyển dụng
+interviewer: người phỏng vấn
+interviewee: người được phỏng vấn
+client: khách hàng (sử dụng dịch vụ)
+customer: khách hàng mua sắm
+partner: đối tác
+consultant: chuyên gia tư vấn
+freelancer: người làm tự do
+founder: người sáng lập
+office: văn phòng
+cubicle: khu vực làm việc ngăn vách
+boardroom: phòng họp lớn
+stationery: văn phòng phẩm
+report: báo cáo
+contract: hợp đồng
+agreement: thỏa thuận
+proposal: đề xuất
+presentation: bài thuyết trình
+schedule: lịch trình
+agenda: chương trình nghị sự
+deadline: hạn chót
+meeting: cuộc họp
+conference: hội nghị
+seminar: hội thảo chuyên đề
+workshop: buổi hội thảo thực hành
+project: dự án
+task: nhiệm vụ
+assignment: phân việc được giao
+goal: mục tiêu
+objective: mục tiêu cụ thể
+strategy: chiến lược
+plan: kế hoạch
+feedback: phản hồi
+email: thư điện tử
+message: tin nhắn
+memo: bản ghi nhớ
+notice: thông báo
+announcement: thông báo
+salary: lương
+wage: tiền công(theo giờ/ngày)
+bonus: tiển thưởng
+income: thu nhập
+budget: ngân sách
+expense: chi phí
+loss: thua lỗ
+invoice: hóa đơn(tính tiền)
+receipt: biên lai
+payment: khoản thanh toán
+account: tài khoản
+department: phòng ban
+human resources: bộ phận nhân sự
+marketing: bộ phận tiếp thị
+accounting: bộ phận kế toán
+sales: bộ phận bán hàng
+
+
+desk: bàn làm việc
+chair: ghế làm việc
+computer: máy tính bàn
+laptop: máy tính xách tay
+printer: máy in
+scanner: máy quét
+photocopier: máy photocopy
+projector: máy chiếu
+telephone: điện thoại bàn
+notebook: sổ tay
+pen: bút mực
+pencil: bút chì
+eraser: cục tẩy
+stapler: dập ghim
+paperclip: kẹp giấy
+folder: bì hồ sơ / thư mục
+envelope: phong bì
+document: tài liệu
